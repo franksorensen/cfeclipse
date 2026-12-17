@@ -10,6 +10,5 @@
   </parent>
   <groupId>org.cfeclipse.ide</groupId>
   <artifactId>org.cfeclipse.cfml.snippets.update</artifactId>
-  <version>1.5.3</version>
   <packaging>eclipse-update-site</packaging>
 </project>

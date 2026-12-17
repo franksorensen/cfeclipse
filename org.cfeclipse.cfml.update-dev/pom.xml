@@ -10,7 +10,6 @@
 	    <relativePath>../pom.xml</relativePath>
 	</parent>
 	<artifactId>org.cfeclipse.cfml.update-dev</artifactId>
-	<version>1.5.3</version>
 	<packaging>eclipse-repository</packaging>
 	<properties>
 		<site.suffix>-dev</site.suffix>

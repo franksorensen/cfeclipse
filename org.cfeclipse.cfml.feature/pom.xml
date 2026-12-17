@@ -9,7 +9,6 @@
     <relativePath>../pom.xml</relativePath>
   </parent>
   <artifactId>org.cfeclipse.cfml.feature</artifactId>
-  <version>1.5.3</version>
   <packaging>eclipse-feature</packaging>
   <build>
   	<plugins>

@@ -4,4 +4,4 @@ Bundle-Name: Templates Fragment
 Bundle-SymbolicName: org.cfeclipse.cfml.templates.fragment;singleton:=true
 Bundle-Version: 1.0.0.3
 Fragment-Host: org.cfeclipse.cfml
-Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-RequiredExecutionEnvironment: JavaSE-25

@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>org.cfeclipse.ide</groupId>
 	<artifactId>org.cfeclipse.cfml.product</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<packaging>eclipse-repository</packaging>
 	<build>
 		<plugins>

@@ -75,9 +75,9 @@ public final class SaveStateAction implements IWorkbenchWindowActionDelegate {
 		// Save the version number.
 		memento.putString(IWorkbenchConstants.TAG_VERSION, VERSION_STRING[1]);
 		// Save how many plug-ins were loaded while restoring the workbench
-		memento.putInteger(IWorkbenchConstants.TAG_PROGRESS_COUNT, 10); // we
-																		// guesstimate
-																		// this
+		//memento.putInteger(IWorkbenchConstants.TAG_PROGRESS_COUNT, 10); // we
+		//																// guesstimate
+		//																// this
 		// Save the advisor state.
 		result.add(Status.OK_STATUS);
 		// Save the workbench windows.

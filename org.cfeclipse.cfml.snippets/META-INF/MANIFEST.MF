@@ -1,9 +1,9 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %bundle-name
-Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-RequiredExecutionEnvironment: JavaSE-25
 Bundle-SymbolicName: org.cfeclipse.cfml.snippets;singleton:=true
-Bundle-Version: 1.0.0.3
+Bundle-Version: 1.0.0.4
 Bundle-Activator: org.cfeclipse.cfml.snippets.SnippetPlugin
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
